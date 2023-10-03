@@ -6,7 +6,7 @@ Witaj w grze "Cities Builder 2023 President's Edition"! Twoim celem jest zarząd
 
 1. Twój Stan Konta:
 
-Początkowo masz $75,000 na koncie. To jest kapitał, którym rozpoczynasz grę. Twoim zadaniem jest go mądrze wydawać i pomnażać.
+Początkowo masz $50,000 na koncie. To jest kapitał, którym rozpoczynasz grę. Twoim zadaniem jest go mądrze wydawać i pomnażać.
 
 2. Budowa Budynków:
 
